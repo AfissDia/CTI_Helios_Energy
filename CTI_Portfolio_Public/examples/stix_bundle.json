@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--81895a14-5b3c-427f-b354-bb0e108d6a57",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--dbb2b85e-8240-4170-9b89-19c713e0ac1f",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "Portfolio demonstration",
+      "identity_class": "individual"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce079fa-0f2a-47bd-b298-6505317a5cab",
+      "created_by_ref": "identity--dbb2b85e-8240-4170-9b89-19c713e0ac1f",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "name": "Synthetic domain marker",
+      "description": "Fictional marker for training; not a threat indicator in the real world.",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "pattern": "[domain-name:value = 'review.invalid']",
+      "valid_from": "2026-01-01T00:00:00.000Z",
+      "confidence": 0
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--5c7b9b07-6148-4dad-bed5-ed1c191dcd0a",
+      "created_by_ref": "identity--dbb2b85e-8240-4170-9b89-19c713e0ac1f",
+      "created": "2026-01-01T00:00:00.000Z",
+      "modified": "2026-01-01T00:00:00.000Z",
+      "content": "This fictional indicator illustrates classification and referencing only. No real threat is asserted.",
+      "object_refs": [
+        "indicator--fce079fa-0f2a-47bd-b298-6505317a5cab"
+      ]
+    }
+  ]
+}

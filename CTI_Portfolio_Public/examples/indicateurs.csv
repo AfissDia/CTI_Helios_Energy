@@ -1,0 +1,3 @@
+id,type,valeur,contexte,decision
+DEMO-01,domain,review.invalid,Nom fictif pour exercice,review
+DEMO-02,ip-dst,192.0.2.42,Adresse de documentation non malveillante,context

@@ -1,0 +1,6 @@
+[
+  {"event": {"event_type": "review_requested", "environment": "training"}, "expected": true},
+  {"event": {"event_type": "review_completed", "environment": "training"}, "expected": false},
+  {"event": {"event_type": "review_requested", "environment": "production"}, "expected": false},
+  {"event": {"environment": "training"}, "expected": false}
+]

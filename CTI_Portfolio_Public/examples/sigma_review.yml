@@ -1,0 +1,16 @@
+title: Training application review marker
+id: 524874ba-2b12-4f8d-a650-c2e36d9e3cb8
+status: experimental
+description: Detects an explicit review marker in a fictional training application.
+author: Portfolio demonstration
+logsource:
+    product: training_app
+    service: audit
+detection:
+    selection:
+        event_type: review_requested
+        environment: training
+    condition: selection
+falsepositives:
+    - Expected training activity
+level: informational

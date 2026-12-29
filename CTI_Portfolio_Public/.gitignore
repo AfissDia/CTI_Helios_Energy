@@ -1,0 +1,19 @@
+# Données et documents non destinés à la publication
+private/
+sources/
+raw/
+exports-prives/
+evidence-privees/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.log
+
+# Fichiers locaux
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

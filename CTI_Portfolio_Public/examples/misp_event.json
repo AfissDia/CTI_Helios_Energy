@@ -1,0 +1,29 @@
+{
+  "Event": {
+    "uuid": "6b4f307f-b036-4482-a3a6-bf8afb615c39",
+    "info": "Portfolio demonstration - synthetic data only",
+    "date": "2026-01-01",
+    "distribution": "0",
+    "threat_level_id": "4",
+    "analysis": "0",
+    "published": false,
+    "Attribute": [
+      {
+        "uuid": "e01ec980-c714-4108-8dde-6ba348180c93",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "review.invalid",
+        "to_ids": false,
+        "comment": "Fictional marker; not malicious."
+      },
+      {
+        "uuid": "f02870ec-1205-4308-9f33-8955d5c20baa",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "192.0.2.42",
+        "to_ids": false,
+        "comment": "RFC 5737 documentation address."
+      }
+    ]
+  }
+}
