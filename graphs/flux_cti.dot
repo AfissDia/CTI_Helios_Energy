@@ -1,0 +1,16 @@
+digraph CTI {
+  graph [rankdir=TB, bgcolor="#F4F7FB", pad="0.35", nodesep="0.35", ranksep="0.40", fontname="DejaVu Sans", compound=true, dpi=145, labelloc=t, label=<<FONT POINT-SIZE="20" COLOR="#172B46"><B>Du signal au renseignement exploitable</B></FONT><BR/><FONT POINT-SIZE="11" COLOR="#52657C">Démarche d'analyse CTI pour une équipe SOC</FONT>>];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#C4D0DE", fillcolor="#FFFFFF", fontcolor="#172B46", margin="0.22,0.16", penwidth=1.3];
+  edge [color="#71859C", penwidth=1.45, arrowsize=0.7];
+  sources [label=<<B>Collecte</B><BR/><FONT POINT-SIZE="10">Journaux · alertes · indicateurs</FONT>>, width=3.3];
+  triage [label=<<B>Triage et qualification</B><BR/><FONT POINT-SIZE="10">Pertinence · confiance · contexte</FONT>>, fillcolor="#E7F1FF", color="#7395CA", width=3.3];
+  analyse [label=<<B>Corrélation et chronologie</B><BR/><FONT POINT-SIZE="10">Faits, hypothèses et incohérences</FONT>>, fillcolor="#E7F1FF", color="#7395CA", width=3.3];
+  misp [label=<<B>MISP</B><BR/><FONT POINT-SIZE="10">Capitalisation des IOC</FONT>>, width=2.3, fillcolor="#E2F3EE", color="#78A999"];
+  stix [label=<<B>STIX 2.1</B><BR/><FONT POINT-SIZE="10">Échange structuré</FONT>>, width=2.3, fillcolor="#E2F3EE", color="#78A999"];
+  sigma [label=<<B>Sigma</B><BR/><FONT POINT-SIZE="10">Pistes de détection</FONT>>, width=2.3, fillcolor="#E2F3EE", color="#78A999"];
+  result [label=<<FONT COLOR="#FFFFFF"><B>Synthèse SOC</B><BR/><FONT POINT-SIZE="10">Renseignement et recommandations</FONT></FONT>>, fillcolor="#203D64", color="#203D64", width=3.3];
+  sources -> triage -> analyse;
+  {rank=same; misp; stix; sigma}
+  analyse -> {misp stix sigma};
+  {misp stix sigma} -> result;
+}

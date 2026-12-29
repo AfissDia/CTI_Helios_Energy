@@ -1,0 +1,5 @@
+OK : jeu CSV fictif
+OK : cohérence MISP et CSV
+OK : structure et références STIX
+OK : 4/4 cas de sélection
+Tous les contrôles locaux ont réussi.

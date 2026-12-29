@@ -1,5 +1,7 @@
 # Cyber Threat Intelligence
 
+![MISP](https://img.shields.io/badge/MISP-Threat_Intelligence-1766A7?style=flat-square) ![STIX](https://img.shields.io/badge/STIX-2.1-6750A4?style=flat-square) ![Sigma](https://img.shields.io/badge/Sigma-Detection-DB8A24?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-C6474C?style=flat-square) ![Python](https://img.shields.io/badge/Python-Analysis-3776AB?style=flat-square) ![SOC](https://img.shields.io/badge/SOC-Blue_Team-147D73?style=flat-square)
+
 Projet académique réalisé dans le cadre du Mastère Cybersécurité à La Plateforme_. Cette version publique présente ma démarche de travail sans diffuser les données ni les supports pédagogiques du cas d'étude.
 
 ## Contexte
@@ -19,17 +21,13 @@ Les livrables détaillés du cas académique restent privés. Les exemples ci-de
 
 ## Démarche
 
-```mermaid
-flowchart TD
-    A["Journaux, alertes et indicateurs"] --> B["Triage et qualification"]
-    B --> C["Corrélation et chronologie"]
-    C --> D["MISP : capitalisation"]
-    C --> E["STIX : échange structuré"]
-    C --> F["Sigma : pistes de détection"]
-    D --> G["Synthèse pour le SOC"]
-    E --> G
-    F --> G
-```
+![Démarche CTI](graphs/flux_cti.png)
+
+## Graphe de renseignement
+
+![Graphe STIX de démonstration](graphs/graphe_renseignement_demo.png)
+
+Ce graphe représente les trois objets du [bundle STIX de démonstration](examples/stix_bundle.json) et leurs références. Il utilise un domaine fictif, sans reprendre les données du cas académique.
 
 ## Exemple public
 
@@ -42,6 +40,7 @@ flowchart TD
 | [Règle Sigma](examples/sigma_review.yml) | Détection expérimentale d'un événement applicatif de formation |
 | [Graphe de renseignement](graphs/relations.md) | Liens entre les objets de démonstration |
 | [Validation locale](docs/validation.md) | Vérifications reproductibles et limites |
+| [Résultat des contrôles](evidence/validation_locale.txt) | Sortie réelle des vérifications Python de la démonstration |
 
 Pour exécuter les vérifications, avec Python 3 et depuis la racine du dépôt :
 

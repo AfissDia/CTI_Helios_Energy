@@ -1,0 +1,12 @@
+digraph STIX {
+  graph [rankdir=TB, bgcolor="#F4F7FB", pad="0.35", nodesep="0.6", ranksep="0.70", fontname="DejaVu Sans", dpi=155, splines=polyline, labelloc=t, label=<<FONT POINT-SIZE="20" COLOR="#172B46"><B>Relations entre objets STIX 2.1</B></FONT><BR/><FONT POINT-SIZE="11" COLOR="#52657C">Démonstration fictive · 3 objets · 3 références</FONT>>];
+  node [shape=box, style="rounded,filled", color="#B5C5D8", fillcolor="#FFFFFF", fontname="DejaVu Sans", fontsize=12, fontcolor="#172B46", margin="0.23,0.16", penwidth=1.5];
+  edge [fontname="DejaVu Sans Mono", fontsize=10, fontcolor="#52657C", color="#71859C", arrowsize=0.8, penwidth=1.6];
+  note [label=<<FONT COLOR="#936323" POINT-SIZE="11"><B>NOTE</B></FONT><BR/><FONT POINT-SIZE="15"><B>Contexte d'analyse</B></FONT><BR/><FONT POINT-SIZE="10">Exercice sans menace réelle</FONT>>, color="#D9B76C", fillcolor="#FFF4DC", width=2.75];
+  indicator [label=<<FONT COLOR="#245E96" POINT-SIZE="11"><B>INDICATOR</B></FONT><BR/><FONT POINT-SIZE="15"><B>review.invalid</B></FONT><BR/><FONT POINT-SIZE="10">Domaine fictif, confiance 0</FONT>>, color="#80A8D8", fillcolor="#E7F1FF", width=2.75];
+  identity [label=<<FONT COLOR="#2D765F" POINT-SIZE="11"><B>IDENTITY</B></FONT><BR/><FONT POINT-SIZE="15"><B>Portfolio demonstration</B></FONT><BR/><FONT POINT-SIZE="10">Auteur de la démonstration</FONT>>, color="#80B6A1", fillcolor="#E2F3EE", width=3.3];
+  {rank=same; note; indicator}
+  note -> indicator [label="object_refs", color="#4779AA", fontcolor="#245E96", constraint=false];
+  note -> identity [label="created_by_ref"];
+  indicator -> identity [label="created_by_ref"];
+}
