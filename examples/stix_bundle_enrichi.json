@@ -1,0 +1,213 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0fc14ed-48b0-4ba2-b201-64fb6012b000",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "name": "Équipe SOC de démonstration",
+      "identity_class": "group"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--419108bb-172f-5ebe-b9eb-cec79e9f32da",
+      "value": "review.invalid",
+      "resolves_to_refs": [
+        "ipv4-addr--6f176fc7-7669-5ed6-8463-3505003e6fb1"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--6f176fc7-7669-5ed6-8463-3505003e6fb1",
+      "value": "192.0.2.42"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--0a8fb0b7-9a71-53e9-a11d-b7a638d75af3",
+      "value": "198.51.100.27"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--367624f1-ac4d-57bf-9507-c7b207684a64",
+      "name": "training-summary.txt"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--0a189521-06f8-4f60-b688-464e5172ee39",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "first_observed": "2026-01-01T10:00:00.000Z",
+      "last_observed": "2026-01-01T10:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "domain-name--419108bb-172f-5ebe-b9eb-cec79e9f32da",
+        "ipv4-addr--6f176fc7-7669-5ed6-8463-3505003e6fb1"
+      ]
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--5b4c90e8-9114-48bf-8154-3ef1da8b3f75",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "first_observed": "2026-01-01T10:00:00.000Z",
+      "last_observed": "2026-01-01T10:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "ipv4-addr--0a8fb0b7-9a71-53e9-a11d-b7a638d75af3"
+      ]
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--525ea570-7764-40cc-b672-f7301608abda",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "first_observed": "2026-01-01T10:00:00.000Z",
+      "last_observed": "2026-01-01T10:00:00.000Z",
+      "number_observed": 1,
+      "object_refs": [
+        "file--367624f1-ac4d-57bf-9507-c7b207684a64"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8341f1fb-cdcd-41b9-94b4-3ae9cb4f4a78",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "name": "Marqueur DNS",
+      "description": "Marqueur de formation fictif. Aucun caractère malveillant établi.",
+      "pattern": "[domain-name:value = 'review.invalid']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-01-01T10:00:00.000Z",
+      "confidence": 0
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b62d424d-8cfc-436d-8ce5-c6cd4558e5c9",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "name": "Marqueur IP",
+      "description": "Marqueur de formation fictif. Aucun caractère malveillant établi.",
+      "pattern": "[ipv4-addr:value = '198.51.100.27']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-01-01T10:00:00.000Z",
+      "confidence": 0
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23e1233f-1baf-4e80-afbd-d380d654828a",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "name": "Marqueur fichier",
+      "description": "Marqueur de formation fictif. Aucun caractère malveillant établi.",
+      "pattern": "[file:name = 'training-summary.txt']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-01-01T10:00:00.000Z",
+      "confidence": 0
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b4c42379-81e4-4894-bcf0-1058bea39da9",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--8341f1fb-cdcd-41b9-94b4-3ae9cb4f4a78",
+      "target_ref": "observed-data--0a189521-06f8-4f60-b688-464e5172ee39"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d1c47281-b274-4b30-b4be-479053b51ef4",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--b62d424d-8cfc-436d-8ce5-c6cd4558e5c9",
+      "target_ref": "observed-data--5b4c90e8-9114-48bf-8154-3ef1da8b3f75"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a41087a0-0fff-4485-a8e3-9a619bb92570",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--23e1233f-1baf-4e80-afbd-d380d654828a",
+      "target_ref": "observed-data--525ea570-7764-40cc-b672-f7301608abda"
+    },
+    {
+      "type": "grouping",
+      "spec_version": "2.1",
+      "id": "grouping--16741fd9-b083-44c0-9985-1c8d28d994c4",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "name": "Dossier de triage fictif",
+      "context": "unspecified",
+      "description": "Trois observations indépendantes de formation, sans incident avéré.",
+      "object_refs": [
+        "indicator--8341f1fb-cdcd-41b9-94b4-3ae9cb4f4a78",
+        "indicator--b62d424d-8cfc-436d-8ce5-c6cd4558e5c9",
+        "indicator--23e1233f-1baf-4e80-afbd-d380d654828a",
+        "observed-data--0a189521-06f8-4f60-b688-464e5172ee39",
+        "observed-data--5b4c90e8-9114-48bf-8154-3ef1da8b3f75",
+        "observed-data--525ea570-7764-40cc-b672-f7301608abda",
+        "relationship--b4c42379-81e4-4894-bcf0-1058bea39da9",
+        "relationship--d1c47281-b274-4b30-b4be-479053b51ef4",
+        "relationship--a41087a0-0fff-4485-a8e3-9a619bb92570"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--c627318c-7c73-48e4-a812-1e1b60bc713c",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "abstract": "Conclusion du triage",
+      "content": "Aucune menace réelle établie. Marqueurs artificiels, valeurs réservées et fichier fictif. Ne pas traiter ces valeurs comme des IOC réels.",
+      "object_refs": [
+        "grouping--16741fd9-b083-44c0-9985-1c8d28d994c4"
+      ]
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6cb63095-6bf5-4095-a11e-a18b9a2d8ed4",
+      "created": "2026-01-01T10:00:00.000Z",
+      "modified": "2026-01-01T10:00:00.000Z",
+      "created_by_ref": "identity--e1a1553a-f72f-4d95-a69e-55decf0fa9da",
+      "name": "Synthèse de veille SOC",
+      "description": "Exemple public indépendant. Aucune source du cas académique original.",
+      "published": "2026-01-01T10:00:00.000Z",
+      "object_refs": [
+        "grouping--16741fd9-b083-44c0-9985-1c8d28d994c4",
+        "note--c627318c-7c73-48e4-a812-1e1b60bc713c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+OK : 17 objets, identifiants uniques et références résolues
+OK : valeurs réseau réservées, relations et confiance vérifiées
+OK : graphe DOT généré (14 nœuds)
+OK : graphe PNG généré
+Contrôles structurels uniquement ; pas de validation officielle STIX.

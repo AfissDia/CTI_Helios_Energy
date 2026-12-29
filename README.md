@@ -47,6 +47,12 @@ Pour exécuter les vérifications, avec Python 3 et depuis la racine du dépôt 
 ```bash
 python scripts/verifier_exemples.py
 ```
+## Validation locale
+
+![Résultat des contrôles locaux](evidence/validation_locale.png)
+
+Vérification de la cohérence des données MISP et STIX
+et validation des quatre cas de sélection.
 
 ## Outils et technologies
 

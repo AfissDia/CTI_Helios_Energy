@@ -1,0 +1,38 @@
+digraph CTI {
+graph [rankdir=TB, bgcolor="#F4F7FB", pad="0.35", nodesep="0.40", ranksep="0.76", splines=polyline, dpi=145, labelloc=t, fontname="DejaVu Sans", label=<<FONT POINT-SIZE="23" COLOR="#172B46"><B>Graphe de renseignement CTI</B></FONT><BR/><FONT POINT-SIZE="12" COLOR="#52657C">Dossier de triage fictif | 17 objets STIX 2.1 | aucune menace réelle établie</FONT>>];
+node [fontname="DejaVu Sans", fontsize=11, fontcolor="#172B46", style="filled", margin="0.22,0.12", penwidth=1.5];
+edge [fontname="DejaVu Sans Mono", fontsize=9, color="#8295A9", fontcolor="#52657C", arrowsize=0.65, penwidth=1.3];
+n0 [shape=ellipse,style="filled",color="#8191A6",fillcolor="#E5EAF1",label="IDENTITÉ\nÉquipe SOC de démonstration"];
+n1 [shape=box,style="rounded,filled",color="#6FAE96",fillcolor="#DCF1E9",label="DOMAINE\nreview.invalid"];
+n2 [shape=box,style="rounded,filled",color="#6FAE96",fillcolor="#DCF1E9",label="IP DOCUMENTATION\n192.0.2.42"];
+n3 [shape=box,style="rounded,filled",color="#6FAE96",fillcolor="#DCF1E9",label="IP DOCUMENTATION\n198.51.100.27"];
+n4 [shape=box,style="rounded,filled",color="#6FAE96",fillcolor="#DCF1E9",label="FICHIER\ntraining-summary.txt"];
+n5 [shape=box,style="rounded,filled",color="#887AC2",fillcolor="#E5E4F9",label="OBSERVATION\nRelevé DNS"];
+n6 [shape=box,style="rounded,filled",color="#887AC2",fillcolor="#E5E4F9",label="OBSERVATION\nRelevé réseau"];
+n7 [shape=box,style="rounded,filled",color="#887AC2",fillcolor="#E5E4F9",label="OBSERVATION\nRelevé fichier"];
+n8 [shape=ellipse,style="filled",color="#C16B91",fillcolor="#F9E4EC",label="INDICATEUR\nMarqueur DNS\nConfiance : 0"];
+n9 [shape=ellipse,style="filled",color="#C16B91",fillcolor="#F9E4EC",label="INDICATEUR\nMarqueur IP\nConfiance : 0"];
+n10 [shape=ellipse,style="filled",color="#C16B91",fillcolor="#F9E4EC",label="INDICATEUR\nMarqueur fichier\nConfiance : 0"];
+n11 [shape=hexagon,style="filled",color="#4A7BAE",fillcolor="#DCE9F9",label="DOSSIER\nDossier de triage fictif"];
+n12 [shape=note,style="filled",color="#D1A04E",fillcolor="#FFF0D6",label="NOTE\nConclusion du triage\nAucun incident avéré"];
+n13 [shape=box,style="rounded,filled",color="#4A7BAE",fillcolor="#DCE9F9",label="RAPPORT\nSynthèse de veille SOC"];
+n1 -> n2 [label="resolves_to_refs",style=solid];
+n5 -> n1 [label="object_refs",style=solid];
+n6 -> n3 [label="object_refs",style=solid];
+n7 -> n4 [label="object_refs",style=solid];
+n11 -> n8 [label="object_refs",style=solid];
+n11 -> n9 [label="object_refs",style=solid];
+n11 -> n10 [label="object_refs",style=solid];
+n12 -> n11 [label="object_refs",style=dashed];
+n13 -> n11 [label="object_refs",style=solid];
+n13 -> n12 [label="object_refs",style=solid];
+n13 -> n0 [label="created_by_ref",style=solid];
+n8 -> n5 [label="based-on",style=solid];
+n9 -> n6 [label="based-on",style=solid];
+n10 -> n7 [label="based-on",style=solid];
+{rank=same; n13; n0;}
+{rank=same; n12; n11;}
+{rank=same; n8; n9; n10;}
+{rank=same; n5; n6; n7;}
+{rank=same; n1; n3; n4;}
+}
