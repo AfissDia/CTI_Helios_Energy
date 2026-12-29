@@ -47,12 +47,16 @@ Pour exécuter les vérifications, avec Python 3 et depuis la racine du dépôt 
 ```bash
 python scripts/verifier_exemples.py
 ```
-## Validation locale
 
-![Résultat des contrôles locaux](evidence/validation_locale.png)
+## Graphe de renseignement
 
-Vérification de la cohérence des données MISP et STIX
-et validation des quatre cas de sélection.
+![Graphe de renseignement CTI](graphs/graphe_cti_enrichi.png)
+
+Représentation de 17 objets STIX 2.1 et de leurs relations
+à partir d'un scénario de démonstration fictif.
+
+[Documentation du graphe](graphs/graphe_cti_enrichi.md)
+
 
 ## Outils et technologies
 
